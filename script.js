@@ -162,7 +162,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const frameCount = 240;
         
         const currentFrame = index => (
-            `public/herosection/ezgif-frame-${index.toString().padStart(3, '0')}.png`
+            `assets/herosection/ezgif-frame-${index.toString().padStart(3, '0')}.png`
         );
         
         const images = [];
