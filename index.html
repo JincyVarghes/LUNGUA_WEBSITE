@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNGUA | The Future of Respiratory Care</title>
+    <meta name="description" content="LUNGUA: An AI-integrated smart inhaler ecosystem for personalized asthma care.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="section">
+        <div class="content hero-content fade-in">
+            <h1 class="gradient-text">What If Your Inhaler<br>Could Think For You?</h1>
+            <p class="subtitle">Discover LUNGUA. The revolutionary AI-integrated smart inhaler prototype that decodes the rhythm of your breath.</p>
+            <div class="device-container">
+                <!-- Placeholder for 3D Inhaler -->
+                <div class="inhaler-3d-mockup" id="hero-inhaler">
+                    <div class="glow"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Discover the Prototype</span>
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM SECTION -->
+    <section id="problem" class="section">
+        <div class="content fade-in">
+            <h2>The Challenge</h2>
+            <p class="description">Millions struggle with asthma. Missed doses, improper inhalation techniques, and reactive care lead to emergency situations.</p>
+            <div class="glass-cards-row">
+                <div class="glass-card stagger-in">
+                    <h3>Missed Doses</h3>
+                    <p>Forgetfulness can trigger severe attacks.</p>
+                </div>
+                <div class="glass-card stagger-in">
+                    <h3>Improper Technique</h3>
+                    <p>Over 70% of patients use inhalers incorrectly.</p>
+                </div>
+                <div class="glass-card stagger-in">
+                    <h3>Delayed Alerts</h3>
+                    <p>Caregivers remain unaware until it's too late.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTION SECTION -->
+    <section id="solution" class="section">
+        <div class="content fade-in">
+            <h2 class="gradient-text">Enter LUNGUA</h2>
+            <p class="description">A visionary system connecting hardware and AI to provide active monitoring and personalized respiratory care.</p>
+            <div class="visual-wrapper" style="position: relative; height: 150px; display: flex; align-items: center; justify-content: center;">
+                <div class="glowing-orb" style="position: absolute; width:100px; height:100px; border-radius:50%; background:var(--accent-purple); filter:blur(30px); opacity:0.6; animation: float 4s ease-in-out infinite alternate;"></div>
+                <div class="solution-text" style="position: relative; z-index: 2; font-size: 1.5rem; font-weight:800; letter-spacing:2px; text-transform:uppercase;">Intelligent. Seamless. Connected.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCROLL ANIMATION OVERVIEW SECTION -->
+    <section id="hardware-scroll-anim" class="scroll-animation-section">
+        <div class="animation-intro content fade-in">
+            <h2 class="gradient-text" style="font-size: 3rem; margin-bottom: 0.5rem;">The Anatomy of Care.</h2>
+            <p class="description" style="margin-bottom: 0;">Scroll down to explore the intricate engineering inside LUNGUA.</p>
+        </div>
+        <div class="sticky-container">
+            <div class="canvas-wrapper">
+                <div class="canvas-fade-overlay" id="canvas-overlay"></div>
+                <canvas id="hero-canvas"></canvas>
+                <div class="scroll-overlays">
+                    <div class="overlay-text overlay-1 gradient-border glass-card">
+                        <h3 class="gradient-text">XIAO ESP32-S3 Core</h3>
+                        <p>Powered by a tiny yet mighty microcontroller tracking real-time breathing data.</p>
+                    </div>
+                    <div class="overlay-text overlay-2 gradient-border glass-card">
+                        <h3 class="gradient-text">Precise Airflow Detection</h3>
+                        <p>Measures precise inhale duration up to fractions of a second to ensure proper usage.</p>
+                    </div>
+                    <div class="overlay-text overlay-3 gradient-border glass-card">
+                        <h3 class="gradient-text">Real-Time BLE 5.0</h3>
+                        <p>Instantaneous data transmission securely to your mobile ecosystem.</p>
+                    </div>
+                    <div class="overlay-text overlay-4 gradient-border glass-card">
+                        <h3 class="gradient-text">Intelligent Alerts</h3>
+                        <p>AI-driven anomaly detection instantly warns you of irregular breathing patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HARDWARE BREAKDOWN -->
+    <section id="hardware" class="section">
+        <div class="content fade-in">
+            <h2>Hardware Engineering</h2>
+            <p class="description">Built on the powerful ESP32-S3 microcontroller. Every breath is monitored, analyzed, and securely transmitted.</p>
+            <div class="hardware-grid">
+                <div class="hardware-visual">
+                    <!-- Exploded view placeholder -->
+                    <div class="exploded-view">
+                        <div class="part" id="part-inhaler">Inhaler Body</div>
+                        <div class="part" id="part-sensor">Airflow Sensor</div>
+                        <div class="part" id="part-mcu">ESP32 BLE Chip</div>
+                        <div class="part" id="part-battery">LiPo Battery</div>
+                    </div>
+                </div>
+                <div class="hardware-features">
+                    <div class="feature stagger-in">
+                        <h4>Inhalation Sensor</h4>
+                        <p>Measures precise inhale duration (e.g., "D:0.52s").</p>
+                    </div>
+                    <div class="feature stagger-in">
+                        <h4>Medicine Trigger</h4>
+                        <p>Verifies physical button presses ("B:1").</p>
+                    </div>
+                    <div class="feature stagger-in">
+                        <h4>Ultra-Low Power</h4>
+                        <p>Deep sleep mode ensures weeks of battery life.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATA FLOW -->
+    <section id="data-flow" class="section">
+        <div class="content fade-in">
+            <h2>Seamless Data Sync</h2>
+            <p class="description">Real-time BLE transmission from device to mobile application with zero latency.</p>
+            <div class="flow-container">
+                <div class="step" id="flow-breath">Airflow</div>
+                <div class="line" id="line1"></div>
+                <div class="step" id="flow-sensor">Sensor</div>
+                <div class="line" id="line2"></div>
+                <div class="step" id="flow-ble">BLE 5.0</div>
+                <div class="line" id="line3"></div>
+                <div class="step" id="flow-app">Mobile App</div>
+                <div class="line" id="line4"></div>
+                <div class="step" id="flow-ai" class="ai-node">AI Core</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI INTELLIGENCE -->
+    <section id="ai" class="section">
+        <div class="content fade-in">
+            <h2 class="gradient-text">Neural Anomaly Detection</h2>
+            <p class="description">A TensorFlow Lite model analyzes sequences of 64 data points in real-time, detecting abnormal patterns using reconstruction error.</p>
+            <div class="neural-net">
+                <div class="layer layer-input">
+                    <div class="node"></div><div class="node"></div><div class="node"></div><div class="node"></div>
+                </div>
+                <div class="layer layer-hidden active-layer">
+                    <div class="node"></div><div class="node"></div><div class="node"></div>
+                </div>
+                <div class="layer layer-output">
+                    <div class="node alert-node"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ALERT SYSTEM -->
+    <section id="alert" class="section">
+        <div class="content fade-in">
+            <h2>Smart Emergency System</h2>
+            <p class="description">If distress is detected, LUNGUA immediately triggers localized GPS alerts to caregivers and emergency contacts.</p>
+            <div class="map-container">
+                <div class="map-bg"></div>
+                <div class="radar"></div>
+                <div class="glass-card alert-modal stagger-in">
+                    <div class="alert-icon">⚠️</div>
+                    <div>
+                        <h4>Anomaly Detected</h4>
+                        <p>Notifying Caregiver: Sarah M.<br>ETA: 3 mins</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APP UI SHOWCASE -->
+    <section id="app-showcase" class="section">
+        <div class="content fade-in">
+            <h2>The Brain Behind LUNGUA</h2>
+            <p class="description">A beautiful, data-rich dashboard engineered for clarity and immediate action.</p>
+            <div class="app-ui glass-card">
+                <div class="app-header">
+                    <span>LUNGUA Dashboard</span>
+                    <span class="status-dot"></span>
+                </div>
+                <div class="app-body">
+                    <div class="graph-container">
+                        <h4>Live Airflow (L/min)</h4>
+                        <div class="animated-graph" id="airflow-graph">
+                            <canvas id="airflowCanvas"></canvas>
+                        </div>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <span class="value">98%</span>
+                            <span class="label">SpO2 (Est.)</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="value">0.8s</span>
+                            <span class="label">Avg Inhale</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FUTURE VISION SECTION -->
+    <section id="future" class="section">
+        <div class="content fade-in">
+            <h2 class="gradient-text">Predicting the Unpredictable</h2>
+            <p class="description">Moving from reactive treatments to proactive healthcare. LUNGUA represents the future of AI-driven personalized medicine.</p>
+            <div class="vision-cards">
+                <div class="glass-card min-card stagger-in">Personalized Dosing</div>
+                <div class="glass-card min-card stagger-in">Environmental Triggers</div>
+                <div class="glass-card min-card stagger-in">Clinical Research</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="cta" class="section">
+        <div class="content fade-in">
+            <h1>The Future of Respiratory Care Starts Here.</h1>
+            <p class="prototype-note">*LUNGUA is an advanced research prototype and concept model.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
